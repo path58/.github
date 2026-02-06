@@ -1,6 +1,12 @@
-## Path58
+<p align="center">
+  <img src="../assets/path58-logo-wide-text.png" alt="Path58" width="400">
+</p>
 
-**Revenue consultancy & AI-powered workflow engineering**
+<p align="center">
+  <strong>Revenue consultancy & AI-powered workflow engineering</strong>
+</p>
+
+---
 
 We help companies turn revenue operations from art into science — through GTM strategy, revenue modeling, and intelligent automation tools.
 
